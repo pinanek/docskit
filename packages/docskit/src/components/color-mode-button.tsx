@@ -31,12 +31,12 @@ export function ColorModeButton(): import("@solidjs/web").JSX.Element {
 
     if (motion) {
       try {
-        const [{ animate }, { createSpring }] = await Promise.all([
+        const [{ animate }, { spring }] = await Promise.all([
           import("animejs/animation"),
           import("animejs/easings/spring"),
         ]);
         if (current !== request) return;
-        morph = animate(element, { d: next, ease: createSpring({ stiffness: 300, damping: 40 }) });
+        morph = animate(element, { d: next, ease: spring({ stiffness: 300, damping: 40 }) });
         return;
       } catch {
         if (current !== request) return;
