@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1](https://github.com/pinanek/docskit/compare/v0.4.0...v0.4.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update workspace dependencies ([fe3fcf3](https://github.com/pinanek/docskit/commit/fe3fcf39df4c7274857371630d4c2c4640abdfecfeff485d5f65159d68dee5cb))
+* **dev:** preserve Solid JSX during hydration ([b330b3f](https://github.com/pinanek/docskit/commit/b330b3f15cbd506b2d9b6671f16976e1bb6f0a8c13a9cd979d6cda87c6cdf7ea))
+
 ## [0.4.0](https://github.com/pinanek/docskit/compare/v0.3.0...v0.4.0) (2026-12-03)
 
 
