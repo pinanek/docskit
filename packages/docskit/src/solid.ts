@@ -17,6 +17,8 @@ interface RuntimeOptions extends DiscoveryOptions {
   routes: string[];
 }
 
+const solidJsxPackages = ["@pinanek/docskit", "@kobalte/core", "@lucide/solid"];
+
 export function defineSiteConfig({
   config,
   projectRoot,
@@ -47,7 +49,9 @@ export function defineSiteConfig({
         "virtual:docskit/math-styles": fromPackage("./mdx/math-styles.jsx"),
       },
     },
-    ssr: { noExternal: ["@pinanek/docskit", "@kobalte/core", "@lucide/solid"] },
+    // These packages ship JSX that must go through the Solid compiler in dev too.
+    optimizeDeps: { exclude: solidJsxPackages },
+    ssr: { noExternal: solidJsxPackages },
     server: {
       watch: { ignored: ["**/.docskit/tasks/**"] },
       fs: {
