@@ -1,6 +1,6 @@
 {
   "name": "@pinanek/docskit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Build opinionated static documentation sites with Markdown and search.",
   "license": "MIT",
   "bin": {
